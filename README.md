@@ -71,8 +71,7 @@ QueryLens/
 │   ├── test_database.py
 │   └── test_comparator.py
 └── docs/
-    ├── MODULES.md
-    └── RESUME_AND_INTERVIEW.md
+    └── MODULES.md
 ```
 
 ---
@@ -194,15 +193,4 @@ python -m pytest -q
 
 34 tests cover parsing, all rule families, plan parsing/rendering for both backends, read-only guards, metadata introspection, equivalence checking, CLI flows, and a Streamlit dashboard smoke test.
 
-## Roadmap coverage
-
-| Phase | Delivered |
-| --- | --- |
-| 1 — Environment and database setup | `config.py`, `database.py`, `sql/demo_schema.sql`, seeded demo |
-| 2 — SQL parser | `parser.py` (sqlglot AST, fingerprint, structure extraction) |
-| 3 — Query analysis engine | `analyzer.py`, `recommender.py` |
-| 4 — Execution-plan comparison | `explain.py`, `comparator.py`, SVG/Mermaid/ASCII renderers |
-| 5 — Dashboard | `dashboard.py` + `cli.py` |
-| 6 — Testing and documentation | `tests/`, `docs/MODULES.md`, `docs/RESUME_AND_INTERVIEW.md`, this README |
-
-See [docs/MODULES.md](docs/MODULES.md) for a module-by-module explanation and [docs/RESUME_AND_INTERVIEW.md](docs/RESUME_AND_INTERVIEW.md) for resume bullets and technical interview Q&A.
+See [docs/MODULES.md](docs/MODULES.md) for a module-by-module explanation.
